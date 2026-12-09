@@ -719,9 +719,9 @@
     },
     "HumanRetinaLRSData": {
       "name": "HumanRetinaLRSData",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "spdx": ["MIT"],
-      "sha256": "0gcmds2k32dxhrs7rwqxw331g995cb9m9k58hrrd8w47x9azm8j8",
+      "sha256": "1ahcnz6fxxycd1jgjc8370i4l271fl8cx7sc8lbysvs0lglb4nwg",
       "depends": ["BiocFileCache", "SummarizedExperiment", "osfr"]
     },
     "IHWpaper": {
@@ -1853,9 +1853,9 @@
     },
     "celldex": {
       "name": "celldex",
-      "version": "1.23.0",
+      "version": "1.24.0",
       "spdx": ["GPL-3.0-only"],
-      "sha256": "0m1wvy8wyz3vyi8amm1khqks26nh3h80sicgqvb0dcnw7ggd3jc0",
+      "sha256": "1xgk16szxcinnc4a32m14928yk81ap5rbq0lh2y2fmip5kp9j395",
       "depends": ["AnnotationDbi", "AnnotationHub", "DBI", "DelayedArray", "DelayedMatrixStats", "ExperimentHub", "Matrix", "RSQLite", "S4Vectors", "SummarizedExperiment", "alabaster_base", "alabaster_matrix", "alabaster_se", "gypsum", "jsonlite"]
     },
     "cfToolsData": {
@@ -2798,9 +2798,9 @@
     },
     "scRNAseq": {
       "name": "scRNAseq",
-      "version": "2.27.0",
+      "version": "2.28.0",
       "spdx": ["CC0-1.0"],
-      "sha256": "051br2p76q3mzrl5cssx00jcskqrqsbd36qjaqwwc23hzsv3kjm0",
+      "sha256": "0srmh8j5p9q310wnga5fc6d27py2jm9w0nwy7x8ysfvp7rnap3jf",
       "depends": ["AnnotationDbi", "AnnotationHub", "BiocGenerics", "DBI", "DelayedArray", "ExperimentHub", "GenomicFeatures", "GenomicRanges", "Matrix", "RSQLite", "S4Vectors", "SingleCellExperiment", "SparseArray", "SummarizedExperiment", "alabaster_base", "alabaster_matrix", "alabaster_sce", "ensembldb", "gypsum", "jsonlite"]
     },
     "scTHI_data": {
