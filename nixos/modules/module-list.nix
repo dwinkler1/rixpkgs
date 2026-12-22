@@ -195,7 +195,6 @@
   ./programs/cfs-zen-tweaks.nix
   ./programs/chromium.nix
   ./programs/chrysalis.nix
-  ./programs/clash-verge.nix
   ./programs/cloudfoundry-cli.nix
   ./programs/cnping.nix
   ./programs/comma.nix
@@ -542,6 +541,7 @@
   ./services/continuous-integration/buildbot/worker.nix
   ./services/continuous-integration/buildkite-agents.nix
   ./services/continuous-integration/forgejo-runner.nix
+  ./services/continuous-integration/garm-provision.nix
   ./services/continuous-integration/garm.nix
   ./services/continuous-integration/gitea-actions-runner.nix
   ./services/continuous-integration/github-runners.nix
@@ -714,6 +714,7 @@
   ./services/hardware/deepcool-digital-linux.nix
   ./services/hardware/dell-bios-fan-control.nix
   ./services/hardware/display.nix
+  ./services/hardware/edgepad.nix
   ./services/hardware/fancontrol.nix
   ./services/hardware/framework-control.nix
   ./services/hardware/freefall.nix
@@ -737,6 +738,7 @@
   ./services/hardware/libinput.nix
   ./services/hardware/lirc.nix
   ./services/hardware/logiops.nix
+  ./services/hardware/makima.nix
   ./services/hardware/monado.nix
   ./services/hardware/nvidia-container-toolkit
   ./services/hardware/nvidia-optimus.nix
@@ -864,6 +866,8 @@
   ./services/matrix/mautrix-whatsapp.nix
   ./services/matrix/mjolnir.nix
   ./services/matrix/pantalaimon.nix
+  ./services/matrix/policyserv-setup-bot.nix
+  ./services/matrix/policyserv.nix
   ./services/matrix/rust-federation-tester.nix
   ./services/matrix/synapse-auto-compressor.nix
   ./services/matrix/synapse.nix
@@ -1335,6 +1339,7 @@
   ./services/networking/liberaforms
   ./services/networking/libreqos.nix
   ./services/networking/libreswan.nix
+  ./services/networking/limnoria.nix
   ./services/networking/livekit-ingress.nix
   ./services/networking/livekit.nix
   ./services/networking/llama-swap.nix
@@ -1427,6 +1432,7 @@
   ./services/networking/picosnitch.nix
   ./services/networking/pihole-ftl.nix
   ./services/networking/pixiecore.nix
+  ./services/networking/playit.nix
   ./services/networking/pleroma.nix
   ./services/networking/portmaster.nix
   ./services/networking/porxie.nix
@@ -1488,7 +1494,6 @@
   ./services/networking/stunnel.nix
   ./services/networking/sunshine.nix
   ./services/networking/supplicant.nix
-  ./services/networking/supybot.nix
   ./services/networking/suricata/default.nix
   ./services/networking/syncplay.nix
   ./services/networking/syncthing-relay.nix
@@ -1825,6 +1830,7 @@
   ./services/web-apps/monica.nix
   ./services/web-apps/moodle.nix
   ./services/web-apps/movim.nix
+  ./services/web-apps/musivault.nix
   ./services/web-apps/netbox.nix
   ./services/web-apps/nextcloud-notify_push.nix
   ./services/web-apps/nextcloud-whiteboard-server.nix
@@ -1836,7 +1842,6 @@
   ./services/web-apps/node-red.nix
   ./services/web-apps/nogon.nix
   ./services/web-apps/nostr-rs-relay.nix
-  ./services/web-apps/ocis.nix
   ./services/web-apps/olivetin.nix
   ./services/web-apps/omniroute.nix
   ./services/web-apps/oncall.nix

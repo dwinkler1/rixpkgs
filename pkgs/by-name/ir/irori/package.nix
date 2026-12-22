@@ -1,6 +1,7 @@
 {
   lib,
   irori-unwrapped,
+  makeBinaryWrapper,
   steam,
   extraEnv ? { },
   extraLibraries ? pkgs: [ ],
@@ -20,8 +21,15 @@ steam.buildRuntimeEnv {
   }
   // extraEnv;
 
+  nativeBuildInputs = [ makeBinaryWrapper ];
+
   extraInstallCommands = ''
-    ln -s ${irori-unwrapped}/share $out/share
+    mkdir -p $out/share/wayland-sessions
+    ln -s ${irori-unwrapped}/share/{applications,icons,metainfo} $out/share
+    makeWrapper ${irori-unwrapped}/bin/irori-session $out/bin/irori-session \
+      --set IRORI_BIN $out/bin/irori
+    substitute {${irori-unwrapped},$out}/share/wayland-sessions/irori-session.desktop \
+      --replace-fail ${irori-unwrapped} $out
   '';
 
   extraLibraries =
@@ -62,7 +70,9 @@ steam.buildRuntimeEnv {
   privateTmp = false;
   runScript = lib.getExe irori-unwrapped;
 
+  passthru = { inherit (irori-unwrapped) providedSessions; };
+
   meta = irori-unwrapped.meta // {
-    platforms = [ "x86_64-linux" ];
+    platforms = lib.platforms.linux;
   };
 }

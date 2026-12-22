@@ -7,6 +7,7 @@
   glib-networking,
   gnugrep,
   gobject-introspection,
+  gogdl,
   gst_all_1,
   icoextract,
   legendary-gl,
@@ -29,13 +30,13 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "faugus-launcher";
-  version = "2.6.3";
+  version = "2.6.6";
 
   src = fetchFromGitHub {
     owner = "Faugus";
     repo = "faugus-launcher";
     tag = finalAttrs.version;
-    hash = "sha256-HUuEpjq8r+4aZGqc0uHyssJKNldLBJLNr5/p749Tivg=";
+    hash = "sha256-nOlDv4WB3d+ZQPojCzRbCOijxFWH8ZBi2C46HzMxLN8=";
   };
 
   postPatch = ''
@@ -44,7 +45,8 @@ python3Packages.buildPythonApplication (finalAttrs: {
 
     substituteInPlace faugus/path_manager.py \
       --replace-fail "PathManager.user_data('faugus-launcher/umu-run')" "'${lib.getExe umu-launcher}'" \
-      --replace-fail "PathManager.user_data('faugus-launcher/legendary')" "'${lib.getExe legendary-gl}'"
+      --replace-fail "PathManager.user_data('faugus-launcher/legendary')" "'${lib.getExe legendary-gl}'" \
+      --replace-fail "PathManager.user_data('faugus-launcher/gogdl')" "'${lib.getExe gogdl}'"
   ''
   + lib.optionalString lsfgSupport ''
     substituteInPlace faugus/path_manager.py \
@@ -66,6 +68,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
     webkitgtk_6_0
   ]
   ++ (with gst_all_1; [
+    gst-plugins-bad
     gst-plugins-base
     gst-plugins-good
     gstreamer

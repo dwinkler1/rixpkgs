@@ -2,8 +2,8 @@
   lib,
   appimageTools,
   fetchurl,
-  version ? "0.9.22.0",
-  hash ? "sha256-hQLyYRY3czwGBRszRsYuueOZfCd6j7PinYlbXQRb0Ho=",
+  version ? "0.10.2.0",
+  hash ? "sha256-52RCgqZwt8UdywSKrWeIy9Xr8615ckMiW/VmLaM+hEs=",
 }:
 
 appimageTools.wrapType2 (finalAttrs: {

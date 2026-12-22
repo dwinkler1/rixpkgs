@@ -30,13 +30,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "cinnamon-desktop";
-  version = "6.8.1";
+  version = "6.8.4";
 
   src = fetchFromGitHub {
     owner = "linuxmint";
     repo = "cinnamon-desktop";
     tag = finalAttrs.version;
-    hash = "sha256-queTutRSY/VLOOMvw5sylfDQKpMfpXfh7sPAfPreRtc=";
+    hash = "sha256-ylf6A4wGPDrWJhCPts+yAMWGnCUJFdgsf1E95Usrhmw=";
   };
 
   patches = [
